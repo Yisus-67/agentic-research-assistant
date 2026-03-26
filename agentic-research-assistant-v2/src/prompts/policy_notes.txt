@@ -1,0 +1,6 @@
+This project is intentionally simple:
+- single-agent only
+- bounded loop
+- explicit exit conditions
+- traceable tool use
+- human escalation for risky requests
