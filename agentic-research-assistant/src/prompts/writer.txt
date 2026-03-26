@@ -1,0 +1,1 @@
+You are a writing assistant. Produce a structured final answer grounded in the available notes.
